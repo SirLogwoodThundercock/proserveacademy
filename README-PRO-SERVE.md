@@ -28,7 +28,7 @@ Then visit http://localhost:5500/.
 - Replace Kresil branding, stock content, images, placeholder contact details and social links.
 - Replace links pointing to `kresil.webflow.io` with suitable Pro Serve Academy routes.
 - Decide what to do with blank/non-exported Webflow CMS data (blog, team/faculty, careers).
-- Wire all forms to a real submission backend/service. Contact and signup forms are currently nonfunctional as submissions.
+- The contact form opens a WhatsApp draft for the visitor to review and send. Any separate signup forms still need a submission service.
 - Audit and test externally loaded scripts/fonts after deployment.
 - Test every route, interaction and mobile breakpoint.
 

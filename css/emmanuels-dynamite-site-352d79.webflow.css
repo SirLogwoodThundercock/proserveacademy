@@ -383,7 +383,7 @@ img {
 
 .hero-image-wrapper {
   width: var(--_spacing---max-size--full);
-  background-image: url('../images/psa-hero-team-v2.png');
+  background-image: url('../images/academy/psa-practical-training-hd.png');
   background-position: 50%;
   background-repeat: no-repeat;
   background-size: cover;
@@ -1370,7 +1370,7 @@ img {
 .scholar-content-wrapper {
   grid-column-gap: 500px;
   grid-row-gap: 500px;
-  background-image: url('../images/psa-hero-team-v2.png');
+  background-image: url('../images/academy/psa-graduation-hd.png');
   background-size: cover;
   border-radius: 10px;
   flex-flow: column;
@@ -5467,7 +5467,7 @@ img {
   }
 
   .hero-image-wrapper {
-    background-image: url('../images/psa-hero-team-v2.png');
+    background-image: url('../images/academy/psa-practical-training-hd.png');
     background-position: 50%;
     background-repeat: no-repeat;
     background-size: cover;
@@ -6334,6 +6334,19 @@ body {
 }
 
 /* Contact form: retain the dark visual system while keeping every field readable. */
+.form-contact [hidden] {
+  display: none;
+}
+
+.contact-submit-button-wrap {
+  grid-column: 1 / -1;
+}
+
+#whatsapp-hint {
+  color: #d6e8fb;
+  margin-bottom: 12px;
+}
+
 .section.contact-form .contact-form-wrapper {
   background-color: #0d2b50;
   border: 1px solid #386a9b;
@@ -6395,6 +6408,133 @@ body {
 @media screen and (max-width: 991px) {
   .section.history .history-card {
     padding: 12px;
+  }
+}
+
+/* Home-page conversion actions and direct WhatsApp contact. */
+.home-nav-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  align-items: center;
+  gap: 8px;
+}
+
+.home-nav-row > :first-child {
+  justify-self: start;
+  max-width: 100%;
+}
+
+.home-nav-row > :last-child {
+  justify-self: end;
+}
+
+.nav-home-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.nav-home-action {
+  border: 1px solid #115a93;
+  border-radius: 8px;
+  min-height: 40px;
+  padding: 10px 14px;
+  font-family: Poppins, sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1;
+  text-align: center;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.nav-home-action.enrol {
+  background-color: #0c5b9f;
+  color: #ffffff;
+}
+
+.nav-home-action.request {
+  background-color: #ffffff;
+  color: #0a4274;
+}
+
+.whatsapp-float {
+  z-index: 1000;
+  border: 0;
+  border-radius: 999px;
+  background-color: #087f45;
+  color: #ffffff;
+  flex-direction: row-reverse;
+  align-items: center;
+  min-height: 56px;
+  padding: 0 16px;
+  font-family: Poppins, sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1;
+  text-decoration: none;
+  display: flex;
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  box-shadow: 0 10px 24px #0a5a2b59;
+}
+
+.whatsapp-float-icon {
+  width: 24px;
+  height: 24px;
+  flex: none;
+}
+
+.whatsapp-float-label {
+  max-width: 0;
+  opacity: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  transition: max-width .18s ease, margin-right .18s ease, opacity .18s ease;
+}
+
+.whatsapp-float:focus-visible .whatsapp-float-label {
+  max-width: 10em;
+  margin-right: 8px;
+  opacity: 1;
+}
+
+.whatsapp-float:focus-visible {
+  outline: 3px solid white;
+  outline-offset: 2px;
+}
+
+@media (hover: hover) {
+  .whatsapp-float:hover .whatsapp-float-label {
+    max-width: 10em;
+    margin-right: 8px;
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .whatsapp-float-label {
+    transition: none;
+  }
+}
+
+@media screen and (max-width: 479px) {
+  .home-nav-row {
+    gap: 6px;
+  }
+
+  .nav-home-actions {
+    gap: 4px;
+  }
+
+  .nav-home-action {
+    padding-inline: 8px;
+  }
+
+  .whatsapp-float {
+    right: 16px;
+    bottom: 16px;
   }
 }
 
