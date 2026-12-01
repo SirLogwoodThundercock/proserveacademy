@@ -52,6 +52,17 @@
   line-height: 1.2;
 }
 
+/* Keep the original mobile hero flow while showing the complete 3:2 photograph. */
+@media (max-width: 767px) {
+  .section.hero .hero-image-wrapper {
+    height: auto;
+    min-height: 0;
+    aspect-ratio: 3 / 2;
+    background-position: center;
+    background-size: 100% auto;
+  }
+}
+
 /* A logo panel and a readable name for each of the five government bodies. */
 .section.sponsor .brand-wrapper {
   grid-template: none / repeat(2, minmax(0, 1fr));

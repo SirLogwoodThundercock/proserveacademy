@@ -6216,6 +6216,233 @@ body {
   background-color: #041329;
 }
 
+/* Shared brand refinements: keep highlighted phrases crisp and grounded. */
+.tag-title-wrap,
+.title-tag-wrap {
+  border-radius: 6px;
+}
+
+/* The supplied chain-and-star artwork sits quietly behind footer content. */
+.footer {
+  isolation: isolate;
+  overflow: hidden;
+  position: relative;
+}
+
+.footer::before {
+  content: "";
+  z-index: 0;
+  opacity: .1;
+  background-image: url('../images/footer-chain-stars.png');
+  background-position: center;
+  background-repeat: repeat;
+  background-size: 680px auto;
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+}
+
+.footer > .container {
+  z-index: 1;
+  position: relative;
+}
+
+/* Upper footer: four calm, clearly separated information columns. */
+.footer {
+  padding-top: 0;
+}
+
+.footer .logo-and-nav-wrapper {
+  grid-template-columns: minmax(270px, 1.05fr) minmax(320px, 1.45fr) minmax(150px, .52fr) minmax(210px, .8fr);
+  gap: 0;
+  align-items: stretch;
+  display: grid;
+}
+
+.footer .logo-and-social-wrapper {
+  grid-column: 1;
+  gap: 38px;
+  max-width: none;
+  min-height: 420px;
+  padding: 76px clamp(32px, 4vw, 76px);
+  border-right: 1px solid rgb(132 177 211 / 20%);
+}
+
+.footer .footer-wrap {
+  gap: 30px;
+}
+
+.footer .footer-text {
+  max-width: 370px;
+  color: rgb(237 246 255 / 76%);
+  font-size: 16px;
+  line-height: 1.62;
+}
+
+.footer .footer-social-wrapper {
+  gap: 14px;
+}
+
+.footer .social-heading,
+.footer .footer-nav-title {
+  color: #8db9dc;
+  opacity: 1;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: .14em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.footer .footer-social-block {
+  background-color: rgb(255 255 255 / 5%);
+  border-color: rgb(174 213 243 / 30%);
+}
+
+.footer .contact-and-navlinks,
+.footer .footer-nav-wrapper {
+  display: contents;
+}
+
+.footer .footer-details-wrap {
+  grid-column: 2;
+  gap: 22px;
+  max-width: none;
+  padding: 80px clamp(32px, 5vw, 96px);
+}
+
+.footer .footer-link {
+  color: #f6faff;
+  font-size: 18px;
+  font-weight: 500;
+  letter-spacing: -.02em;
+  line-height: 1.35;
+}
+
+.footer .footer-nav-links {
+  gap: 18px;
+  padding: 80px clamp(24px, 3vw, 58px);
+}
+
+.footer .footer-nav-links:nth-child(1) {
+  grid-column: 3;
+}
+
+.footer .footer-nav-links:nth-child(2) {
+  grid-column: 4;
+  border-left: 1px solid rgb(132 177 211 / 20%);
+}
+
+.footer .footer-nav-wrap {
+  gap: 14px;
+}
+
+.footer .footer-nav-link {
+  color: #f6faff;
+  font-size: 18px;
+  letter-spacing: -.02em;
+}
+
+@media screen and (max-width: 991px) {
+  .footer .logo-and-nav-wrapper {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .footer .logo-and-social-wrapper {
+    grid-column: 1 / -1;
+    min-height: auto;
+    padding: 56px clamp(28px, 7vw, 56px);
+    border-right: 0;
+    border-bottom: 1px solid rgb(132 177 211 / 20%);
+  }
+
+  .footer .footer-details-wrap {
+    grid-column: 1 / -1;
+    padding: 46px clamp(28px, 7vw, 56px);
+  }
+
+  .footer .footer-nav-links:nth-child(1),
+  .footer .footer-nav-links:nth-child(2) {
+    padding-top: 0;
+    padding-bottom: 46px;
+  }
+
+  .footer .footer-nav-links:nth-child(1) {
+    grid-column: 1;
+    padding-left: clamp(28px, 7vw, 56px);
+  }
+
+  .footer .footer-nav-links:nth-child(2) {
+    grid-column: 2;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .footer .logo-and-nav-wrapper {
+    grid-template-columns: 1fr;
+  }
+
+  .footer .footer-details-wrap,
+  .footer .footer-nav-links:nth-child(1),
+  .footer .footer-nav-links:nth-child(2) {
+    grid-column: 1;
+    padding: 38px 28px;
+  }
+
+  .footer .footer-details-wrap,
+  .footer .footer-nav-links:nth-child(1) {
+    border-bottom: 1px solid rgb(132 177 211 / 20%);
+  }
+
+  .footer .footer-nav-links:nth-child(2) {
+    border-left: 0;
+  }
+}
+
+/* Keep the footer brand signature present without overpowering the links. */
+.footer .footer-bottom-part-wrap {
+  height: clamp(150px, 12vw, 190px);
+  margin-top: 36px;
+  overflow: hidden;
+}
+
+.footer .footer-large-text {
+  height: 100%;
+}
+
+.footer .footer-brand-text {
+  color: transparent;
+  font-size: clamp(52px, 8vw, 128px);
+  line-height: .82;
+  padding-top: 76px;
+  white-space: nowrap;
+  -webkit-text-stroke-color: rgb(156 201 236 / 15%);
+}
+
+.footer .footer-overlay {
+  background-image: linear-gradient(180deg, transparent 10%, #041329 88%);
+}
+
+.footer .footer-icon {
+  width: clamp(68px, 6vw, 96px);
+  height: auto;
+  top: 28px;
+  left: 27%;
+  transform: translateX(-50%) rotate(15deg);
+}
+
+@media screen and (max-width: 767px) {
+  .footer .footer-bottom-part-wrap {
+    height: 132px;
+    margin-top: 26px;
+  }
+
+  .footer .footer-brand-text {
+    font-size: clamp(40px, 12vw, 72px);
+    padding-top: 52px;
+  }
+}
+
 .footer-logo {
   width: 190px;
   height: auto;
@@ -6473,6 +6700,10 @@ body {
   color: #0a4274;
 }
 
+.navbar-v1 .header-desktop-logo {
+  display: block;
+}
+
 .whatsapp-float {
   z-index: 1000;
   border: 0;
@@ -6622,6 +6853,61 @@ body {
 
   .navbar-v1 .drop-inner-block-responsive .nav-link-text {
     color: white;
+  }
+
+  /* Match the homepage's compact mobile header on every live page. */
+  .navbar-v1 .home-nav-row {
+    grid-template-columns: minmax(44px, 1fr) auto 44px;
+    gap: 4px;
+  }
+
+  .navbar-v1 .mobile-academy-mark {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+  }
+
+  .navbar-v1 .header-desktop-logo {
+    display: none;
+  }
+
+  .navbar-v1 .mobile-academy-mark::before {
+    content: "";
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: #0967aa url('../images/pro-serve-mark.png') 53.5% 54% / 218% auto no-repeat;
+  }
+
+  .navbar-v1 .home-nav-row .nav-home-actions {
+    gap: 2px;
+  }
+
+  .navbar-v1 .home-nav-row .nav-home-action {
+    border: 0;
+    border-radius: 999px;
+    background: transparent;
+    color: #ffffff;
+    min-width: 44px;
+    min-height: 44px;
+    padding: 0 8px;
+    font-size: .875rem;
+    font-weight: 500;
+  }
+
+  .navbar-v1 .home-nav-row .nav-home-action.enrol {
+    padding-inline: 2px;
+  }
+
+  .navbar-v1 .home-nav-row .enrol span {
+    padding: 6px 12px;
+    border-radius: 999px;
+    background: #d9efff;
+    color: #0a3255;
+    font-weight: 600;
+    line-height: 1.2;
   }
 }
 
