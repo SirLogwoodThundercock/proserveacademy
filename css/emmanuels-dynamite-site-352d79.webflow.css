@@ -6495,6 +6495,8 @@ body {
 
 .section.why .tag-title-wrap.yellow {
   color: #061c37;
+  display: inline-block;
+  white-space: nowrap;
 }
 
 #Service .service-card-stack {
