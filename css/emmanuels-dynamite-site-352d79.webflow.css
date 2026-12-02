@@ -383,8 +383,8 @@ img {
 
 .hero-image-wrapper {
   width: var(--_spacing---max-size--full);
-  background-image: url('../images/academy/psa-practical-training-hd.png');
-  background-position: 50%;
+  background-image: url('../images/academy/psa-professional-workshop.png');
+  background-position: center 63%;
   background-repeat: no-repeat;
   background-size: cover;
   flex-flow: column;
@@ -5482,7 +5482,7 @@ img {
   }
 
   .hero-image-wrapper {
-    background-image: url('../images/academy/psa-practical-training-hd.png');
+    background-image: url('../images/academy/psa-professional-workshop.png');
     background-position: 50%;
     background-repeat: no-repeat;
     background-size: cover;
@@ -6497,6 +6497,25 @@ body {
   color: #061c37;
 }
 
+#Service .service-card-stack {
+  display: contents;
+}
+
+@media screen and (min-width: 992px) {
+  /* Keep the sticky surface opaque while the card inside it scales in. */
+  #Service .service-card-stack {
+    display: block;
+    position: sticky;
+    top: 60px;
+    background-color: #07172d;
+  }
+
+  #Service .service-card-stack > .service-card {
+    position: relative;
+    top: auto;
+  }
+}
+
 .section.why .progress-item-label,
 .section.why .progress-item-percent {
   color: #f4f8ff;
@@ -6637,8 +6656,18 @@ body {
   padding: 14px;
 }
 
+.section.history .history-year-and-text {
+  min-width: 0;
+}
+
 .section.history .history-image-wrap {
   gap: 12px;
+}
+
+@media screen and (min-width: 992px) {
+  .section.history .history-image-wrap {
+    flex-shrink: 0;
+  }
 }
 
 .section.history .history-image {
